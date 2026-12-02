@@ -1,0 +1,29 @@
+// Add any global css for the theme here
+
+// imports the base global style
+@import '../../../styles/_global-styles.scss';
+
+
+h1, h2, h3, h4, h5, h6, a {
+    color: #333;
+}
+.btn-primary {
+    background-color: #F3E3D4;
+    color: #333;
+}
+.badge-info {
+    background-color: #F3E3D4;
+    color: #333;
+}
+.badge-secondary {
+    background-color: #F3E3D4;
+    color: #333;
+}
+.page-item.active .page-link {
+    background-color: #F3E3D4;
+    color: #333;
+}
+.list-group-item.active {
+    background-color: #F3E3D4;
+    color: #333;
+}
